@@ -2,10 +2,10 @@
 
 **Website and download: [fragball.predze.dk](https://fragball.predze.dk)**
 
-![Fragball gameplay: a frag streak in the forest](gameplay.gif)
+![Fragball gameplay: a frag streak](gameplay.gif)
 
-A top-down 4v4 arena shooter in the spirit of Babo Violent: capture the flag, team deathmatch, free for all
-and king of the hill, against bots or friends.
+A top-down 4v4 arena shooter in the spirit of Babo Violent: capture the flag, team deathmatch, free for all,
+king of the hill and clan arena, against bots or friends.
 
 ## Download
 Get the latest version from **[Releases](https://github.com/LarsSoeMikkelsen/fragball-releases/releases/latest)**:
