@@ -5,7 +5,7 @@
 ![Fragball gameplay: a frag streak](gameplay.gif)
 
 A top-down 4v4 arena shooter in the spirit of Babo Violent: capture the flag, team deathmatch, free for all,
-king of the hill and clan arena, against bots or friends.
+king of the hill, clan arena, last ball rolling and co-op horde, against bots or friends.
 
 ## Download
 Get the latest version from **[Releases](https://github.com/LarsSoeMikkelsen/fragball-releases/releases/latest)**:
